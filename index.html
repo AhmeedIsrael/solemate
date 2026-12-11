@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLEMATE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<!--header section  -->  
+    <header>
+        <h1 class="logo">SOLEMATE</h1>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href = "#">Home</a></li>
+                <li><a href = "#">Shop</a></li>
+                <li><a href = "#">About</a></li>
+                <li><a href = "#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href = "#" class="cart">Cart</a>
+        
+    </header>
+
+
+<main>
+<!--hero section--> 
+<section class="hero">
+    <div class="hero-content">
+        <h2>FIND YOUR NEXT STEP.</h2>
+        <p>Discover footwear that moves with you.</p>
+        <a href="shop.html" class="shop-button">Shop Collection</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero-shoe.jpg" alt="Featured sneaker">
+    </div>
+</section>
+
+<section class="products">
+
+    <h2>Our Collection</h2>
+
+    <div class="search-sort">
+        <input type="text" id="search-input" placeholder="Search shoes...">
+
+        <select id="sort-select">
+            <option value="">Sort by</option>
+            <option value="name-asc">Name: A-Z</option>
+            <option value="name-desc">Name: Z-A</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+        </select>
+    </div>
+
+    <p id="no-products" hidden> No products found. Try another search. </p>
+
+    <div class="product-grid">
+        <div class= "product-card">
+            <img src="images/nike_Air_Max_black_sneakers.avif" alt="Nike Air Max black sneakers">
+            <div class="product-info">
+                <h3 class="product-name">Nike Air Max</h3>
+                <p class="product-description">Comfortable everyday sneakers.</p>
+                <p class="product-price">₦85,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+</section>
+</main>
+
+
+<!--footer-->
+<footer class = "footer"></footer>
+
+</body>
+</html>
